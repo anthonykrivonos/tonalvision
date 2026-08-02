@@ -31,9 +31,9 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "less": "2.5.3",
+    "less": "2.7.1",
     "less-plugin-clean-css": "1.5.1",
-    "standard": "6.0.7",
+    "standard": "17.1.2",
     "uglify-js": "2.6.1"
   },
   "scripts": {
@@ -46,7 +46,7 @@
     "postversion": "git push --tags origin master master:gh-pages && npm publish"
   },
   "dependencies": {
-    "@sendgrid/mail": "^6.1.4"
+    "@sendgrid/mail": "^8.1.6"
   },
   "bugs": {
     "url": "https://github.com/blueimp/Bootstrap-Image-Gallery/issues"
